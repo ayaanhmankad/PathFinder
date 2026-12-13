@@ -110,27 +110,6 @@ a {
   color: var(--accent-color);
 }
 
-/* This link looks like a button and opens the Demo Alert page. */
-.page-button {
-  display: inline-block;
-  margin-bottom: 18px;
-  padding: 10px 16px;
-  border-radius: 9px;
-  background: #5865e8;
-  color: white;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-.page-button:hover {
-  background: #6b76f0;
-}
-
-.page-button:focus-visible {
-  outline: 3px solid #646ba9;
-  outline-offset: 3px;
-}
-
 /* Career information and visuals sit side by side on wider screens. */
 .results {
   display: grid;
